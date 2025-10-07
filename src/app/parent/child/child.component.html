@@ -1,0 +1,12 @@
+
+
+<p>Child name: {{ name }} </p>
+
+<!-- using @output -->
+<button (click)="sendMessage()">Child Button</button>
+
+<!-- ngOnChanges usecase -->
+<!-- <p>Username: {{ username }}</p> -->
+
+<ng-content></ng-content>
+<button (click)="change()">Content-Child</button>

@@ -1,0 +1,12 @@
+
+<!-- <app-lc [name]="'Hello, I am sending this to child through input inorder to work with ngOnInit'"> </app-lc> -->
+
+<!-- ngOnChanges -->
+<input  [(ngModel)]="parentName" placeholder="Enter username">
+
+<!-- ngOnContentInit -->
+<app-lc [name]="parentName">
+    <p #project>This is projected content</p>
+</app-lc>
+
+<button (click)="toggle()">OnDestroy</button>

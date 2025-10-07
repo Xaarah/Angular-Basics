@@ -1,0 +1,10 @@
+
+<div *ngFor="let user of displayData">
+    <p> {{user.userId}} </p>
+    <p> {{user.title}} </p>
+    <p> {{user.completed}} </p>
+
+    <button (click)="onEdit(user)">Edit</button>
+    <button (click)="onDelete(user.id!)">Delete</button>
+
+</div>

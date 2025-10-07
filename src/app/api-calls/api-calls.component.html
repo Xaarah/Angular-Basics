@@ -1,0 +1,20 @@
+<form [formGroup]="reactiveForm" (ngSubmit)="onFormSubmit()">
+
+    <h3>To-Do</h3>
+
+    <label>Title</label>
+    <input type="text" placeholder="title" formControlName="title">
+
+    <label>User ID</label>
+    <input type="number" placeholder="Enter ID" formControlName="userId">
+
+    <label>Completed</label>
+    <select formControlName="comp">
+        <option [ngValue] = "true">true</option>
+        <option [ngValue] = "false">false</option>
+    </select>
+
+    <button type="button" (click)="updateUserDetails()" *ngIf="userObj.id">Update</button>
+    <button type="submit" *ngIf="!userObj.id">Submit</button>
+
+</form>

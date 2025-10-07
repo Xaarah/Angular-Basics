@@ -1,0 +1,29 @@
+
+.data-list {
+  margin-bottom: 20px;
+}
+
+.data-item {
+  padding: 10px;
+  margin: 5px auto;
+  background-color: #e3f2fd;
+  border: 1px solid #90caf9;
+  border-radius: 8px;
+  width: 80%;
+  font-size: 1rem;
+}
+
+.get-button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  background-color: #007BFF;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.get-button:hover {
+  background-color: #0056b3;
+}

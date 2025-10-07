@@ -1,0 +1,38 @@
+
+
+<!-- Using @Output -->
+<p>{{receivedMessage}}</p>
+<app-child [name]="'Hello, my dear child'" (buttonClicked)="handleMessage($event)"></app-child>
+
+<!-- ngOnChanges usecase -->
+<!-- <app-child [username]="name"></app-child>
+<button (click)="sendChanges()">ClickChange</button> -->
+
+<!-- Using ngFor directive -->
+<div *ngFor="let item of [2,3,4,5,6]">
+    <p>Current item is: {{item}}</p>
+</div> 
+<div *ngFor="let item of listOfString">
+    <p>Current array elemnt is {{item}}</p>
+</div>
+
+<!-- ng-content & contentChild -->
+<app-child>
+    <h1 #title>Helllooo from parent using content projection</h1>
+</app-child>
+<app-child>
+  <p #para>Paragraph 1</p>
+  <p #para>Paragraph 2</p>
+  <p #para>Paragraph 3</p>
+</app-child>
+
+<!-- ng-container and ng-template -->
+<button (click)="toggleLogin()">Toggle Login</button>
+<ng-container *ngIf="isLoggedIn; else guestblock">
+    <h2>Welcome Back!</h2>
+    <p>You are now logged in.</p>
+</ng-container>
+<ng-template #guestblock>
+    <h2>Hello, guest!!</h2>
+    <p>Please login to continue.</p>
+</ng-template>
